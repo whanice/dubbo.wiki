@@ -8,7 +8,7 @@ The URL for provider parameters comes from:
 7. others: side/dubbo/timestamp/pid/generic/methods/revision/signature/token/notify/dynamic
 
 #### ApplicationConfig
-application(name) need to transfer。
+application(name) need to transfer.
 
 #### ModuleConfig
 
