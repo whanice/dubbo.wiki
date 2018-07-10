@@ -80,7 +80,7 @@ interface	| Y | N, use path
 layer		| N | N	
 listener		| N | N	
 loadbalance	| Y | Y
-local	| ?? | ??	
+local	| same with stub | ??	
 merger	| Y | N	
 mock	| Y | Y
 monitor	| N | N		
@@ -95,7 +95,7 @@ retries	| Y | N?
 scope	| N | N	
 sent		| Y | N?
 serialization	| Y | Y
-stub  | Y | Y	
+stub  | Y | N	
 timeout	| Y | Y
 token	| Y | Y		
 validation		| Y | N		
