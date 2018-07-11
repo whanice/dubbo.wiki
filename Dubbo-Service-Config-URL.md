@@ -5,7 +5,7 @@ The URL for provider parameters comes from:
 4. ProtocolConfig
 5. ServiceConfig
 6. MethodConfig&ArgumentConfig
-7. others: side/dubbo/timestamp/pid/generic/methods/revision/signature/token/notify/dynamic
+7. others: side/dubbo/timestamp/pid/generic/methods/revision/default/token/notify/dynamic
 
 #### ApplicationConfig
 application(name) need to transfer.
@@ -33,7 +33,7 @@ default	| N | N
 dispatcher	| N | N
 dispather	| N | N
 exchanger	| Y | Y
-extension	| N | N
+extension	| Y | N
 heartbeat	| N | N	
 host		| Y | Y	
 id			| N | N	
