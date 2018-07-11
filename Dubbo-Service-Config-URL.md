@@ -108,7 +108,7 @@ weight	| Y | Y
 Method & Argument Config should not transfer to registry. Use configurators instead.
 
 #### others
-others: side/dubbo/timestamp/pid/generic/methods/revision/signature/notify/dynamic
+others: side/dubbo/timestamp/pid/generic/methods/revision/default/notify/dynamic
 
 the `dubbo` &  `timestamp` & `pid`  should be transfer.
 
